@@ -1,14 +1,14 @@
 Below are working sample pages for MSBuild and Nant, taken from the Documentation section of the Source Code repository:
 
-    **Sample MSBuild.xml File**
+**Sample MSBuild.xml File**
 
-    This is an example MSBuild.xml file, which contains all the settings (both required and optional) to use msbuild.exe to compress and/or minify any casscading style sheets and/or javascript.
+This is an example MSBuild.xml file, which contains all the settings (both required and optional) to use msbuild.exe to compress and/or minify any casscading style sheets and/or javascript.
 
-    _IMPORTANT NOTE_: Please take careful note of the path locations for the following :-
+_IMPORTANT NOTE_: Please take careful note of the path locations for the following :-
 
-    * AssemblyFile
-    * SourceFiles
-    * OutputFile (this can be defined in the xml file OR via the msbuild command line argument)
+* AssemblyFile
+* SourceFiles
+* OutputFile (this can be defined in the xml file OR via the msbuild command line argument)
 
     <?xml version="1.0" encoding="utf-8"?>
     <Project xmlns="http://schemas.microsoft.com/developer/MsBuild/2003">
